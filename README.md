@@ -9,7 +9,7 @@
   <a href="https://shreyakhisa.site"><img alt="Website" src="https://img.shields.io/badge/shreyakhisa.site-2B4FE0?style=flat-square&logo=googlechrome&logoColor=white"></a>
   <a href="https://scholar.google.com/citations?user=gxLVvPsAAAAJ"><img alt="Google Scholar" src="https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white"></a>
   <a href="https://ca.linkedin.com/in/shreyakhisa"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="https://shreyakhisa.site/Shreya_Khisa_CV.pdf"><img alt="CV" src="https://img.shields.io/badge/CV-PDF-C97A12?style=flat-square&logo=readdotcv&logoColor=white"></a>
+  <!-- CV:START updated=2026-11-30 --><a href="cv/Shreya_Khisa_CV.pdf"><img alt="CV (PDF), updated Nov 2026" src="https://img.shields.io/badge/CV-updated_Nov_2026-C97A12?style=flat-square&logo=readdotcv&logoColor=white"></a><!-- CV:END -->
   <a href="mailto:shreyakhisa21@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0F1A2A?style=flat-square&logo=gmail&logoColor=white"></a>
 </p>
 
